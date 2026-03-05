@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi 👋, I'm Abishek Yadav
 
-<!--
-**ABISHEKYADAV-R/ABISHEKYADAV-R** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student
+💻 Passionate about Software Development and Problem Solving
+🚀 Currently learning Data Structures & Algorithms, Web Development, and Cloud Technologies
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+* 💡 Interested in building scalable software and learning modern technologies
+* 📚 Practicing problem solving through coding platforms
+* 🌱 Currently focusing on **DSA, React, and Cloud Technologies**
+
+---
+
+## 🛠️ Languages and Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=java,javascript,c,html,css,react,git,github,aws,vercel,mysql,mongodb,kubernetes" />
+</p>
+
+---
+
+## 📊 Coding Profile
+
+* 💻 **LeetCode:** https://leetcode.com/abishekramesh2005
+
+---
+
+## 🔥 LeetCode Activity
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/abishekramesh2005?theme=dark\&font=Karma\&ext=heatmap)
+
+
+
+---
+
+## ⚡ GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=ABISHEKYADAV-R\&theme=tokyonight)
+
+---
+
+⭐ Always eager to learn new technologies and improve my development skills.
