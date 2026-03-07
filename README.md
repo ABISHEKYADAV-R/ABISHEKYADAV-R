@@ -39,12 +39,6 @@
 
 ---
 
-## ⚡ GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=ABISHEKYADAV-R\&theme=tokyonight)
-
----
-
 ## 📫 Contact Me
 
 <p align="centre">
