@@ -32,9 +32,7 @@
 
 ---
 
-## 🔥 LeetCode Activity
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/abishekramesh2005?theme=dark\&font=Karma\&ext=heatmap)
 
 
 ---
